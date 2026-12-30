@@ -3,6 +3,9 @@
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
+# Load custom configurations
+[ -f $HOME/.config/bash/rc ] && . $HOME/.config/bash/rc
+
 alias ls='ls --color=auto'
 alias diff='diff --color=auto'
 

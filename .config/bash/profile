@@ -1,0 +1,2 @@
+# Hardware acceleration (Uncomment if on Intel HD Graphics)
+# export LIBVA_DRIVER_NAME=iHD

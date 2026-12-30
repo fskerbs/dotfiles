@@ -3,6 +3,9 @@
 # Get the aliases and functions
 [ -f $HOME/.bashrc ] && . $HOME/.bashrc
 
+# Load custom configurations
+[ -f $HOME/.config/bash/profile ] && . $HOME/.config/bash/profile
+
 # Default applications
 export PATH="$HOME/.local/bin:$PATH"
 export EDITOR="vim"
