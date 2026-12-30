@@ -1,6 +1,6 @@
 #!/bin/sh
 
-num=$(od -An -N2 -i /dev/urandom | awk '{print ($1 % 9)}')
+num=$(od -An -N2 -i /dev/urandom | awk '{print ($1 % 5)}')
 
 count=0
 for file in "$HOME/.local/share/backgrounds"/*; do
@@ -10,7 +10,7 @@ for file in "$HOME/.local/share/backgrounds"/*; do
     count=$((count + 1))
 done
 
-if [ "$num" -gt 4 ]; then
+if [ "$num" -gt 2 ]; then
     feh --no-fehbg --bg-fill "$file"
 else
     feh --no-fehbg --bg-tile "$file"
